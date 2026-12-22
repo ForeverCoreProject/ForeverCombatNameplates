@@ -1,7 +1,7 @@
 # ForeverCombatNameplates
 
 Native nameplates for your combat opponents. A World of Warcraft addon for the WoW Forever client (interface 16001), installed and
-updated by the TrinityForeverCore launcher's Addons tab.
+updated by the ForeverCoreProject launcher's Addons tab.
 
 - **Folders:** `ForeverCombatNameplates`, which go in the game's `Interface/AddOns`.
 - **By:** contributed to WoW Forever.
